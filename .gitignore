@@ -1,0 +1,44 @@
+# ===== 데이터 파일 =====
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.json.gz
+*.parquet
+*.zip
+*.gz
+*.tar
+*.7z
+
+# ===== 대용량 임베딩 / 모델 파일 =====
+# 예: GoogleNews-vectors-negative300.bin (약 3.4GB)
+*.bin
+*.model
+*.vec
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.keras
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+
+# ===== Python / Jupyter 부산물 =====
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# ===== 가상환경 =====
+.venv/
+venv/
+env/
+
+# ===== OS / 에디터 =====
+Thumbs.db
+desktop.ini
+.DS_Store
