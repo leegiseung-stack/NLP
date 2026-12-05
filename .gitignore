@@ -12,6 +12,7 @@
 *.txt
 *.jpg
 *.png
+*.xml
 
 # ===== 대용량 임베딩 / 모델 파일 =====
 # 예: GoogleNews-vectors-negative300.bin (약 3.4GB)
